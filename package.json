@@ -1,7 +1,6 @@
 {
   "name": "@local/dsh-dev-self-check",
   "version": "0.1.0",
-  "private": true,
   "description": "按会话开关的 D1–D12 交付前自检：开启后规则注入系统提示词，交付时输出自检快照",
   "type": "module",
   "exports": {
