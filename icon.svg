@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="交付自检 Delivery Self-Check">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A5DF5"/>
+      <stop offset=".55" stop-color="#6E4BF0"/>
+      <stop offset="1" stop-color="#9B45E0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".28" cy=".18" r=".85">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".28"/>
+      <stop offset=".62" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect width="64" height="64" rx="15" fill="url(#glow)"/>
+  <rect x="1.1" y="1.1" width="61.8" height="61.8" rx="14" fill="none" stroke="#FFFFFF" stroke-opacity=".18" stroke-width="1.2"/>
+
+  <!-- 门洞：两侧立柱 + 拱顶，作为「闸」的骨架，弱化为背景层 -->
+  <path d="M18.5 54V29.5a13.5 13.5 0 0 1 27 0V54" fill="none" stroke="#FFFFFF" stroke-opacity=".24" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- 主体：对勾 -->
+  <path d="M21.5 36.5 30 45 43.5 27.5" fill="none" stroke="#FFFFFF" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 门槛：交付前必须跨过的那条线 -->
+  <path d="M19 55.5h26" fill="none" stroke="#FFFFFF" stroke-opacity=".58" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

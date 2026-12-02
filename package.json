@@ -1,0 +1,52 @@
+{
+  "name": "@local/dsh-dev-self-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "按会话开关的 D1–D12 交付前自检：开启后规则注入系统提示词，交付时输出自检快照",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "rules.md",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "icon": "icon.svg",
+  "meta": {
+    "title": "交付自检 · Delivery Self-Check",
+    "description": "在会话「⋯」菜单里按会话开关 D1–D12 交付前自检：开启后每轮注入约 3KB 规则并要求输出自检快照；关闭时只注入一句禁止指令。\n\nA per-session D1–D12 pre-delivery self-check. When on, a ~3KB ruleset rides along in that session's system prompt and the model prints a self-check snapshot before delivering; when off, a single line disables the flow.\n\n注意：开启后规则每轮随系统提示词发送，约 1k token/轮。\nNote: the ruleset is sent every turn while enabled — roughly 1k tokens per turn."
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "prompt",
+    "self-check"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lw0129a/dsh-dev-self-check.git"
+  },
+  "homepage": "https://github.com/lw0129a/dsh-dev-self-check#readme",
+  "bugs": {
+    "url": "https://github.com/lw0129a/dsh-dev-self-check/issues"
+  }
+}

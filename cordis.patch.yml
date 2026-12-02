@@ -1,0 +1,5 @@
+# dsh bundle patch：把交付自检宿主插件插入 profile 的层级栈。
+# 用户的 profile cordis.patch.yml 可按 id 覆盖这一行。
+- insert:
+    - id: dev-self-check
+      name: '@local/dsh-dev-self-check'
